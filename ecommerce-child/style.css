@@ -1,0 +1,59 @@
+/* Theme Name: ecommerce-child
+   Template: twentytwentyfour
+*/
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.announcement-bar {
+    background: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.hero-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-image {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.brand-logos {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px;
+}
+
+.brand-icon {
+    height: 60px;
+}
+
+.new-arrivals {
+    padding: 20px;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    text-align: center;
+}
